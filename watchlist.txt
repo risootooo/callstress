@@ -1,0 +1,21 @@
+# CallStress backtest watchlist — liquid US names with regular 8-K earnings releases
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+TSLA
+JPM
+XOM
+WMT
+AMD
+INTC
+CRM
+ORCL
+NFLX
+COST
+HD
+UNH
+LLY
+AVGO
